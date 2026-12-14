@@ -1,0 +1,15 @@
+# Local campaigns and SQLite sidecars
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.log
+*.ans
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*~
+.DS_Store
