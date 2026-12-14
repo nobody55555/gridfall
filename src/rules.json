@@ -1,0 +1,22 @@
+{
+  "tiers": [
+    {"name":"Relay",  "capacity":96,  "power":0.95, "rent":34, "pfh":0,   "hac":0},
+    {"name":"Vector", "capacity":150, "power":0.80, "rent":55, "pfh":100, "hac":1050},
+    {"name":"Helix",  "capacity":228, "power":0.68, "rent":85, "pfh":180, "hac":2300}
+  ],
+  "policies": [
+    {"tax":5,  "target":0.84, "shock":1.00},
+    {"tax":15, "target":0.95, "shock":0.76},
+    {"tax":25, "target":1.05, "shock":0.54},
+    {"tax":35, "target":1.13, "shock":0.34}
+  ],
+  "events": [
+    {"name":"Quiet markets",    "weight":51,"sun":1,   "demand":0,     "wear":0, "drift":0},
+    {"name":"Solar bloom",      "weight":9, "sun":1.55,"demand":0,     "wear":0, "drift":0},
+    {"name":"Dust front",       "weight":9, "sun":0.42,"demand":0,     "wear":0, "drift":0},
+    {"name":"Inference rush",   "weight":9, "sun":1,   "demand":0.35,  "wear":0, "drift":0},
+    {"name":"Attention strike", "weight":9, "sun":1,   "demand":-0.38, "wear":0, "drift":0},
+    {"name":"Coolant failure",  "weight":6, "sun":0.88,"demand":0,     "wear":12,"drift":0},
+    {"name":"Rogue fork",       "weight":7, "sun":1,   "demand":-0.05, "wear":0, "drift":18}
+  ]
+}
